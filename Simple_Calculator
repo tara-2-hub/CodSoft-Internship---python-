@@ -1,0 +1,31 @@
+# Simple Calculator Using Python
+
+## Project Description
+A simple calculator developed using Python that performs basic arithmetic operations.
+
+## Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Modulus
+- Error handling
+
+## Technologies Used
+- Python 3
+- VS Code
+
+## Concepts Used
+- Functions
+- Loops
+- Conditional Statements
+- Arithmetic Operators
+- Exception Handling
+
+## How to Run
+Run the following command:
+
+python calculator.py
+
+## Conclusion
+This project demonstrates the implementation of basic Python programming concepts to develop a calculator application.
