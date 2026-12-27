@@ -1,0 +1,29 @@
+# Rock-Paper-Scissors Game Using Python
+
+## Project Description
+An interactive Rock-Paper-Scissors game developed using Python where the user plays against the computer.
+
+## Features
+- User selection
+- Random computer selection
+- Winner determination
+- Score tracking
+- Multiple rounds
+- Exit option
+
+## Technologies Used
+- Python 3
+- Random Module
+
+## Concepts Used
+- Functions
+- Lists
+- Loops
+- Conditional Statements
+- Random Selection
+
+## How to Run
+python rock_paper_scissors.py
+
+## Conclusion
+This project demonstrates the use of Python programming concepts to create an interactive game with score tracking.
