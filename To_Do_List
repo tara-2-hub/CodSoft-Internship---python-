@@ -1,0 +1,33 @@
+# To-Do List Application
+
+## Project Description
+A simple To-Do List Application developed using Python. It helps users organize and manage their daily activities.
+
+## Features
+- Add new tasks
+- View all tasks
+- Mark tasks as completed
+- Delete tasks
+- User-friendly command-line interface
+
+## Technologies Used
+- Python 3
+- VS Code
+
+## Concepts Used
+- Functions
+- Lists
+- Loops
+- Conditional Statements
+- User Input
+
+## How to Run
+1. Install Python.
+2. Download or clone this repository.
+3. Open the project in VS Code.
+4. Run the following command:
+
+python todo.py
+
+## Conclusion
+This project demonstrates the practical implementation of Python fundamentals to develop a simple task management application.
