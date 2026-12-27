@@ -1,0 +1,30 @@
+# Contact Book Application Using Python
+
+## Project Description
+A contact management application developed using Python. It allows users to store, search, update, view, and delete contact information.
+
+## Features
+- Add contacts
+- View contact list
+- Search contacts
+- Update contact details
+- Delete contacts
+- Store name, phone, email, and address
+
+## Technologies Used
+- Python 3
+- VS Code
+
+## Concepts Used
+- Lists
+- Dictionaries
+- Functions
+- Loops
+- Conditional Statements
+- Exception Handling
+
+## How to Run
+python contact_book.py
+
+## Conclusion
+This project demonstrates the practical implementation of Python programming concepts to develop a contact management system.
